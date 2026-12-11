@@ -1,0 +1,18 @@
+CATALOGO TO GO - PASOS PARA PUBLICAR EN GITHUB PAGES (gratis)
+
+1. Crea una cuenta en github.com (si no tienes).
+2. Arriba a la derecha toca "+" > "New repository".
+   - Nombre: togo-catalogo
+   - Marca "Public" y toca "Create repository".
+3. En el repositorio nuevo toca "uploading an existing file".
+4. Arrastra TODO el contenido de esta carpeta: index.html, la carpeta img y el archivo .nojekyll.
+   (si el .nojekyll no se ve, no importa: no es obligatorio)
+5. Baja y toca "Commit changes".
+6. Ve a Settings > Pages.
+   - Source: "Deploy from a branch"
+   - Branch: main, carpeta / (root). Toca Save.
+7. Espera 1 o 2 minutos. Tu catalogo quedara en:
+   https://TU-USUARIO.github.io/togo-catalogo/
+
+Despues puedes acortar ese enlace (TinyURL o Bitly) y ponerlo en Instagram.
+Para cambiar algo mas adelante, edita index.html en GitHub o pidele los cambios a Claude.
